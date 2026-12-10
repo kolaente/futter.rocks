@@ -15,8 +15,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@fontsource-variable/open-sans':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
     devDependencies:
       '@tailwindcss/forms':
         specifier: ^0.5.10
@@ -229,8 +229,8 @@ packages:
   '@fontsource-variable/arima@5.3.0':
     resolution: {integrity: sha512-CJbdtqI7noFGlJFivvFqbdDZpGICIYMhcvFJHRnsZ+j6JEIoeKeBZ0kKI6hyX2wIxEom8FdnB6+X0HKPgZ/A0g==}
 
-  '@fontsource-variable/open-sans@5.3.0':
-    resolution: {integrity: sha512-VOfhZfLIOBVa6K/dTEu7scqQXYdGa4jBX8quFpQ0S6574B+W2EOBJf9PkqyVtMEI7WWIWNEbpvPc3vY1mN2mmQ==}
+  '@fontsource-variable/open-sans@5.3.1':
+    resolution: {integrity: sha512-RUh85+SXmZSgMMB6oNyjmGtJPPaaYOlgvgMGtty+W8XDvJ/Pq9b5Pdt2sdEkEP65kkRiaIFS/P49hHs4TQgj8w==}
 
   '@isaacs/cliui@8.0.2':
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
@@ -1205,7 +1205,7 @@ snapshots:
 
   '@fontsource-variable/arima@5.3.0': {}
 
-  '@fontsource-variable/open-sans@5.3.0': {}
+  '@fontsource-variable/open-sans@5.3.1': {}
 
   '@isaacs/cliui@8.0.2':
     dependencies:
